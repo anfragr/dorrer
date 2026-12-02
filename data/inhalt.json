@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "2026-11-27T11:29:28.652Z",
+  "aktualisiert": "",
   "urlaub": {
     "aktiv": false,
     "von": "",
@@ -7,13 +7,9 @@
     "text": ""
   },
   "hinweis": {
-    "aktiv": true,
-    "titel": "Feiertag 8. Dezember geöffnet",
+    "aktiv": false,
+    "titel": "",
     "text": ""
-  },
-  "tagesmenue": {
-    "aktiv": true,
-    "text": "Montag, Dienstag und Freitag von 11:00 bis 14:00 Uhr"
   },
   "oeffnungszeiten": {
     "tage": {
@@ -67,7 +63,7 @@
         "kb": "20:00"
       }
     },
-    "zusatz": "An Feiertagen ist geöffnet außer Weihnachten"
+    "zusatz": "An Feiertagen ist geöffnet."
   },
   "speisekarte": {
     "einleitung": "Wir legen Wert auf Qualität, frische Zutaten und ehrlichen Geschmack. Vom knusprigen Backhendl bis zum feinen Safranrisotto ist für jeden Geschmack etwas dabei.",
@@ -107,8 +103,8 @@
             "preis": ""
           },
           {
-            "name": "Lachsfilet",
-            "text": "Safrangnocci und Winterliches Gemüse",
+            "name": "Goldbrassenfilet",
+            "text": "Auf Tomatennudeln mit Sardellen und frischem Rucola.",
             "preis": ""
           },
           {
@@ -202,5 +198,9 @@
       "text": "Englisches Bier in der Sammeldose."
     }
   ],
-  "facebook": "https://www.facebook.com/profile.php?id=100063646209319"
+  "facebook": "https://www.facebook.com/profile.php?id=100063646209319",
+  "tagesmenue": {
+    "aktiv": true,
+    "text": "Montag, Dienstag und Freitag von 11:00 bis 14:00 Uhr"
+  }
 }
