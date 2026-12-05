@@ -54,6 +54,27 @@
   to = "/"
   status = 301
 
+# Alte WordPress-Bild- und Menüseiten (z. B. /home/dscf4286/) zur Startseite
+[[redirects]]
+  from = "/home/*"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/kulinarik/*"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/speisekarte/*"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/kontakt/*"
+  to = "/"
+  status = 301
+
 [[redirects]]
   from = "/admin"
   to = "/admin/index.html"
